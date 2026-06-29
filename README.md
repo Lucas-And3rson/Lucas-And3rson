@@ -1,51 +1,74 @@
 <div align="center">
 
+<!-- Banner de Boas-Vindas Dinâmico -->
+<img src="https://capsule-render.vercel.app/content?type=waving&color=auto&height=200&section=header&text=Lucas%20Anderson&fontSize=50&animation=fadeIn&theme=github_dark" width="100%" />
+
 # Lucas Anderson
 
-### Full Stack Developer | REST APIs | AI Integration
+### Full Stack Developer • REST APIs • AI Integration
 
-Building scalable web applications with a focus on performance, security, and real-world impact.
+Building software that solves real problems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/devlucasanderson)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel)](https://carrandsu.shop)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail)](mailto:devlucasanderson@gmail.com)
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/devlucasanderson)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://carrandsu.shop)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devlucasanderson@gmail.com)
 
 </div>
 
 ---
 
-# 👋 About Me
+# Hello, world!
 
-I'm a **Full Stack Developer** passionate about building robust, scalable and secure software.
+I'm Lucas, a Full Stack Developer passionate about building scalable, secure and maintainable software.
 
-I have experience designing complete web applications, from software architecture to deployment and production maintenance.
+I enjoy turning complex business requirements into simple, elegant and efficient solutions.
 
-One of my most impactful projects was the development of a **Hospital Management System** for a Brazilian municipality, where I implemented patient management, medical workflows, real-time dashboards, AI integration and advanced security mechanisms.
+My experience includes designing complete web applications, integrating Artificial Intelligence into production systems and building REST APIs focused on performance and reliability.
 
-I enjoy solving real-world problems through technology while continuously learning new tools and software engineering practices.
-
----
-
-# 🚀 What I Do
-
-- 💻 Full Stack Web Development
-- ⚙️ REST API Design & Development
-- 🤖 Artificial Intelligence Integration
-- 🔐 Authentication & Security (2FA, JWT, Middleware)
-- 📊 Real-Time Dashboards
-- 🏗 Software Architecture
-- 🗄 Database Modeling
-- ☁ Deployment & Production Maintenance
+Currently I'm studying **Systems Analysis and Development** while continuously improving my skills in software architecture and backend engineering.
 
 ---
 
-# 🛠 Tech Stack
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Hospital Management System</h3>
+      <p>A complete, high-stakes hospital platform developed for a Brazilian municipality.</p>
+      <ul>
+        <li>Patient Management & Triage</li>
+        <li>Real-Time Dashboards & SSE</li>
+        <li>2FA & Role-Based Authorization</li>
+        <li>Groq AI Integration</li>
+      </ul>
+      <sub><b>Stack:</b> Laravel, Angular, MySQL, Chart.js, REST API</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Fishermen Management System</h3>
+      <p>Management and billing platform developed to modernize operations for Colônia Z-65.</p>
+      <ul>
+        <li>Member Management</li>
+        <li>Financial Control & Billing</li>
+        <li>Administrative Dashboard</li>
+        <li>Production Deployment</li>
+      </ul>
+      <sub><b>Stack:</b> Laravel, PHP, Node.js, JavaScript, MySQL</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+# Tech Stack
 
 ## Backend
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,dotnet,cs,java,python" />
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,dotnet,cs,java,python"/>
 
 </p>
 
@@ -53,15 +76,15 @@ I enjoy solving real-world problems through technology while continuously learni
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=angular,react,nextjs,flutter,js,ts,html,css" />
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,flutter,html,css,js,ts"/>
 
 </p>
 
-## Database
+## Databases
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb"/>
 
 </p>
 
@@ -69,112 +92,54 @@ I enjoy solving real-world problems through technology while continuously learni
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,visualstudio"/>
 
 </p>
 
 ---
 
-# 🏥 Featured Projects
+# Engineering Principles
 
-## Hospital Management System
+<details>
+<summary><b>Core Principles & Architecture (Click to expand)</b></summary>
 
-Complete Hospital ERP developed for the Municipality of Solidão - PE.
+- Software Architecture (Clean Architecture / Layered)
+- Clean Code & SOLID Principles
+- RESTful APIs & Security by Design
+- Scalability & Performance Optimization
+- High Maintainability
+</details>
 
-### Features
+<details>
+<summary><b>Currently Learning & Researching (Click to expand)</b></summary>
 
-- Patient Management
-- Medical Triage
-- Hospital Admissions
-- Bed Management
-- Medical Documentation
-- Real-Time Dashboards
-- AI Integration
-- REST APIs
-- Two-Factor Authentication (2FA)
-- Role-Based Access Control
-
-**Tech**
-
-Laravel • Angular • MySQL • Chart.js • SSE • REST API • Groq AI
+- Docker & Kubernetes
+- CI/CD Pipelines
+- Cloud Computing & Microservices
+- AI Agents & Event-Driven Architecture
+</details>
 
 ---
 
-## Fishermen Management & Billing System
-
-Management platform developed for Colônia de Pescadores e Aquicultores Z-65.
-
-### Features
-
-- Member Management
-- Billing System
-- Custom Payment Slips
-- Financial Control
-- Production Deployment
-
-**Tech**
-
-Laravel • PHP • Node.js • JavaScript • MySQL
-
----
-
-# 📚 Currently Learning
-
-- Software Architecture
-- Design Patterns
-- Docker
-- CI/CD
-- Cloud Computing
-- AI Agents
-- Scalable Systems
-
----
-
-# 🎯 Engineering Principles
-
-- Clean Code
-- SOLID Principles
-- RESTful API Design
-- Security First
-- Performance Optimization
-- Scalability
-- Maintainability
-- Continuous Learning
-
----
-
-# 📈 GitHub Stats
+##  GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Lucas-And3rson&show_icons=true&theme=github_dark&hide_border=true"/>
+| **Stats & Languages** | **Current Streak** |
+| :---: | :---: |
+| <img src="https://github-readme-stats.vercel.app/api?username=Lucas-And3rson&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true" height="160" /> <br> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-And3rson&layout=compact&hide_border=true&theme=github_dark" height="140" /> | <img src="https://streak-stats.demolab.com?user=Lucas-And3rson&theme=github-dark&hide_border=true" height="310" /> |
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-And3rson&layout=compact&theme=github_dark&hide_border=true"/>
+<br>
+
+#### **Activity Profile**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lucas-And3rson&theme=github-dark&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-# 🔥 Contribution Graph
-
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Lucas-And3rson&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
----
-
-# 📫 Let's Connect
-
-- 🌐 Portfolio: https://carrandsu.shop
-- 💼 LinkedIn: https://linkedin.com/in/devlucasanderson
-- 📧 Email: devlucasanderson@gmail.com
-
----
-
-<div align="center">
-
-*"Great software is built by solving real problems, not by using more technologies."*
+> *"Software is more than code — it's about solving real problems with the right technology."*
 
 </div>
